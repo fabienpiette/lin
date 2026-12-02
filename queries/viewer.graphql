@@ -1,0 +1,13 @@
+query Viewer {
+  viewer {
+    name
+    displayName
+    email
+    teams {
+      nodes {
+        key
+        name
+      }
+    }
+  }
+}

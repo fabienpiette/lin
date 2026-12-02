@@ -1,0 +1,19 @@
+query SearchIssues($term: String!, $filter: IssueFilter, $first: Int) {
+  searchIssues(term: $term, filter: $filter, first: $first) {
+    nodes {
+      identifier
+      title
+      state {
+        name
+      }
+      assignee {
+        displayName
+      }
+      labels(first: 20) {
+        nodes {
+          name
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "synthetic: the shape of a GitHub PR attachment as Linear returns it",
+  "title": "fix(api): validate webhook URLs, eng-42",
+  "url": "https://github.com/acme/app/pull/19021",
+  "sourceType": "github",
+  "metadata": {"status": "merged", "number": 19021, "draft": false}
+}

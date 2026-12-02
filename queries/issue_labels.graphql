@@ -1,0 +1,16 @@
+query IssueLabels($filter: IssueLabelFilter, $after: String) {
+  issueLabels(first: 250, after: $after, filter: $filter) {
+    nodes {
+      id
+      name
+      team {
+        id
+        key
+      }
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}

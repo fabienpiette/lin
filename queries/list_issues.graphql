@@ -1,0 +1,22 @@
+query ListIssues($filter: IssueFilter, $first: Int, $orderBy: PaginationOrderBy) {
+  issues(filter: $filter, first: $first, orderBy: $orderBy) {
+    nodes {
+      identifier
+      title
+      state {
+        name
+      }
+      assignee {
+        displayName
+      }
+      labels(first: 20) {
+        nodes {
+          name
+        }
+      }
+      project {
+        name
+      }
+    }
+  }
+}

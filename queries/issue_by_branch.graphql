@@ -1,0 +1,5 @@
+query IssueByBranch($branch: String!) {
+  issueVcsBranchSearch(branchName: $branch) {
+    identifier
+  }
+}

@@ -1,0 +1,76 @@
+query SetContext($id: String!) {
+  viewer {
+    id
+    displayName
+  }
+  issue(id: $id) {
+    id
+    identifier
+    priority
+    state {
+      id
+    }
+    assignee {
+      id
+    }
+    project {
+      id
+    }
+    cycle {
+      id
+    }
+    labels(first: 50) {
+      nodes {
+        id
+      }
+    }
+    team {
+      id
+      key
+      parent {
+        id
+        parent {
+          id
+          parent {
+            id
+          }
+        }
+      }
+      states(first: 100) {
+        nodes {
+          id
+          name
+        }
+      }
+      members(first: 250) {
+        nodes {
+          id
+          name
+          displayName
+          active
+        }
+      }
+      projects(first: 100) {
+        nodes {
+          id
+          name
+          completedAt
+          canceledAt
+          archivedAt
+        }
+      }
+      cycles(first: 100, filter: { isPast: { eq: false } }) {
+        nodes {
+          id
+          number
+          name
+          isPast
+          isNext
+        }
+      }
+      activeCycle {
+        id
+      }
+    }
+  }
+}

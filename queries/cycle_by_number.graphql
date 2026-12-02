@@ -1,0 +1,12 @@
+query CycleByNumber($team: String!, $number: Float!) {
+  team(id: $team) {
+    cycles(first: 1, filter: { number: { eq: $number } }) {
+      nodes {
+        id
+        number
+        name
+        isPast
+      }
+    }
+  }
+}
